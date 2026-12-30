@@ -1,2 +1,2 @@
-# $\pi$ Space Discussions
-The discussion of [$\pi$ space](https://pi-space.pages.dev/)
+# π Space Discussions
+The discussion of [π Space](https://pi-space.pages.dev/)
